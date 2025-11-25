@@ -1,7 +1,6 @@
 streamlit
-pandas
+flask
 numpy
+pandas
 scikit-learn
 plotly
-flask
-pickle5
